@@ -1,0 +1,36 @@
+{
+  "name": "medical-insurance-center",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --host 0.0.0.0 --port 5173",
+    "dev:api": "cd springboot-backend && mvn spring-boot:run",
+    "dev:api:node": "node backend/server.js",
+    "build:api": "cd springboot-backend && mvn clean package -DskipTests",
+    "init:db": "node backend/mysqlSeed.js",
+    "import:data": "node backend/mysqlSeed.js --source",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "element-plus": "^2.11.9",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.23.0",
+    "nanoid": "^5.1.6",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.26",
+    "vue-router": "^4.6.4",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "vite": "^8.1.5"
+  }
+}
